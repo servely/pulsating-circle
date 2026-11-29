@@ -73,7 +73,7 @@
     "semantic-release": "26.0.1",
     "storybook": "10.6.8",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vite-plugin-dts": "5.1.2",
     "vue": "3.5.46",
     "vuetify": "3.13.8"
