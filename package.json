@@ -50,8 +50,8 @@
     "vuetify": "^3.5.2"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@nuxt/eslint-config": "1.17.0",
     "@nuxt/kit": "4.7.0",
     "@semantic-release/exec": "7.1.0",
