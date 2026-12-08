@@ -2599,10 +2599,10 @@ chownr@^3.0.0:
   resolved "https://registry.yarnpkg.com/chownr/-/chownr-3.0.0.tgz#9855e64ecd240a9cc4267ce8a4aa5d24a1da15e4"
   integrity sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==
 
-chromatic@18.16.0:
-  version "18.16.0"
-  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.16.0.tgz#ebaaa8d4cd6cde8d5b30cdaeb07cea014acfd9a2"
-  integrity sha512-GlQHJRdj7GKp5r6W+J3UWVBj5u+8qpi+Sm9cC/8N8Ex8IeY77xOvnqyZHE0LWyoFCm652Ga5BoOWroRxyoqkAw==
+chromatic@18.17.0:
+  version "18.17.0"
+  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.17.0.tgz#af3e00271867736c65201eeeceb2674f3763359b"
+  integrity sha512-rmEHLyyloOhHXqBRb7Jg2rum8RUtLyR+9lcTek6o2q4y/pwU3ORlwaPUVXHVAwmCCUfvgc+IhrRm5NNMkn1swQ==
   dependencies:
     semver "^7.3.5"
 
